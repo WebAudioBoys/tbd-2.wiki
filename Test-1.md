@@ -4,7 +4,7 @@ Notes from the first TBD user test with Greg and Ian.
 
 ## Hard to get the TBD interfacing with DAW... we need clear guidance for users on how to set up their IAC Drivers
 * Hosting template Ableton/Logic set
-* Simplify IAC Driver and route channels through MIDI drivers
+* Simplify IAC Driver and route channels through MIDI drivers (I/O infrastructure now ready for prime time!)
 * Need to create a place to set the now global I/O... IE which IAC driver are you going to send all channels through
 * Help Mode...
 * Find Windows equivalent of IAC and troubleshoot ourselves
