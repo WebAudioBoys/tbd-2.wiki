@@ -1,6 +1,4 @@
-# Second Stage of Development Gameplan!
-
-Notes from the first TBD user test with Greg and Ian.
+Notes from the V1:T1 user test with Greg and Ian.
 
 ## Hard to get the TBD interfacing with DAW... we need clear guidance for users on how to set up their IAC Drivers
 * Hosting template Ableton/Logic set
