@@ -1,3 +1,5 @@
+Notes from the V1:T2 user test with Andre, Tyler, and Willie, and V1:T3 with Nolan (and tbd admin Dave).
+
 ## Observing Behavior:
 * Need a setup page (we have the skeleton now)
 * Users (Nolan) not noticing the chat
